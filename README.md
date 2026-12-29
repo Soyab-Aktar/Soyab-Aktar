@@ -6,7 +6,7 @@
 
 <p align="center">
   <img
-    src="./assets/think-banner.jpg"
+    src="./assets/think-banner.webp"
     alt="Think — Pixel Art Cosmic Banner"
     width="100%"
   />
