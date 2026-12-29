@@ -4,39 +4,24 @@
   Theme support: Automatic light/dark via <picture> prefers-color-scheme
 -->
 
-<table width="100%">
-  <tr>
-    <td width="66%" valign="middle">
-      <p><sub><b>FULL-STACK DEVELOPER &nbsp;&middot;&nbsp; INDIA &nbsp;&middot;&nbsp; @SOYAB-AKTAR</b></sub></p>
-      <h1>EVO</h1>
-      <p><b>Full-stack systems, restrained interfaces, and software built to hold up.</b></p>
-      <p>
-        I build end-to-end web applications focused on TypeScript, relational data modeling,
-        and clean, reliable software architecture &mdash; currently developing
-        <a href="https://github.com/Soyab-Aktar/cloudfusion"><b>CloudFusion</b></a>,
-        a multi-provider cloud storage platform.
-      </p>
-      <p>
-        <sub>
-          <a href="#about">About</a> &nbsp;&middot;&nbsp;
-          <a href="#stack">Stack</a> &nbsp;&middot;&nbsp;
-          <a href="#currently-building">CloudFusion</a> &nbsp;&middot;&nbsp;
-          <a href="#activity">Activity</a> &nbsp;&middot;&nbsp;
-          <a href="#connect">Connect</a>
-        </sub>
-      </p>
-    </td>
-    <td width="34%" align="right" valign="middle">
-      <a href="https://github.com/Soyab-Aktar">
-        <img
-          src="https://avatars.githubusercontent.com/u/142465805?v=4"
-          alt="EVO — Soyab-Aktar profile illustration"
-          width="210"
-        />
-      </a>
-    </td>
-  </tr>
-</table>
+<p><sub><b>FULL-STACK DEVELOPER &nbsp;&middot;&nbsp; INDIA &nbsp;&middot;&nbsp; @SOYAB-AKTAR</b></sub></p>
+<h1>EVO</h1>
+<p><b>Full-stack systems, restrained interfaces, and software built to hold up.</b></p>
+<p>
+  I build end-to-end web applications focused on TypeScript, relational data modeling,
+  and clean, reliable software architecture &mdash; currently developing
+  <a href="https://github.com/Soyab-Aktar/cloudfusion"><b>CloudFusion</b></a>,
+  a multi-provider cloud storage platform.
+</p>
+<p>
+  <sub>
+    <a href="#about">About</a> &nbsp;&middot;&nbsp;
+    <a href="#stack">Stack</a> &nbsp;&middot;&nbsp;
+    <a href="#currently-building">CloudFusion</a> &nbsp;&middot;&nbsp;
+    <a href="#activity">Activity</a> &nbsp;&middot;&nbsp;
+    <a href="#connect">Connect</a>
+  </sub>
+</p>
 
 <hr />
 
