@@ -4,9 +4,9 @@
   Theme support: Automatic light/dark via <picture> prefers-color-scheme
 -->
 
-<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<table>
   <tr>
-    <td width="66%" valign="middle">
+    <td valign="middle">
       <p><sub><b>FULL-STACK DEVELOPER &nbsp;&middot;&nbsp; INDIA &nbsp;&middot;&nbsp; @SOYAB-AKTAR</b></sub></p>
       <h1>EVO</h1>
       <p><b>Full-stack systems, restrained interfaces, and software built to hold up.</b></p>
@@ -26,7 +26,7 @@
         </sub>
       </p>
     </td>
-    <td width="34%" align="right" valign="middle">
+    <td align="right" valign="middle">
       <a href="https://github.com/Soyab-Aktar">
         <img
           src="https://avatars.githubusercontent.com/u/142465805?v=4"
@@ -43,36 +43,36 @@
 <a id="about"></a>
 <sub><b>01 &nbsp;&mdash;&nbsp; ABOUT</b></sub>
 
-<table width="100%" border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td width="60%" valign="top">
-      <h3>Engineering with clarity and restraint.</h3>
-      <p>
-        I turn multi-step real-world workflows into calm, reliable software.
-        Most of my work runs across the full stack &mdash; designing PostgreSQL schemas, writing
-        strict TypeScript APIs with role-based auth, and pairing them with responsive Next.js interfaces.
-      </p>
-      <p>
-        From hotel operations consoles and healthcare booking platforms to multi-provider cloud
-        storage workspaces, I prioritize clear fundamentals, readable architecture, and practical
-        software built to hold up in use.
-      </p>
-    </td>
-    <td width="40%" valign="top">
-      <table>
-        <tr>
-          <td><sub><b>INTERESTS</b></sub><br />Full-stack architecture, relational databases, auth &amp; RBAC, API reliability, UI craft</td>
-        </tr>
-        <tr>
-          <td><sub><b>CURRENTLY LEARNING</b></sub><br />I&rsquo;m currently learning Docker and exploring containerization and deployment workflows. I&rsquo;m also interested in expanding my knowledge of AI application development, particularly Retrieval-Augmented Generation (RAG), LangChain, and Nginx.</td>
-        </tr>
-        <tr>
-          <td><sub><b>BASED IN</b></sub><br />India &nbsp;&middot;&nbsp; Building on GitHub since 2023</td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+<h3>Engineering with clarity and restraint.</h3>
+
+<p>
+  I turn multi-step real-world workflows into calm, reliable software.
+  Most of my work runs across the full stack &mdash; designing PostgreSQL schemas, writing
+  strict TypeScript APIs with role-based auth, and pairing them with responsive Next.js interfaces.
+</p>
+
+<p>
+  From hotel operations consoles and healthcare booking platforms to multi-provider cloud
+  storage workspaces, I prioritize clear fundamentals, readable architecture, and practical
+  software built to hold up in use.
+</p>
+
+<br />
+
+<p>
+  <sub><b>INTERESTS</b></sub><br />
+  Full-stack architecture, relational databases, auth &amp; RBAC, API reliability, UI craft
+</p>
+
+<p>
+  <sub><b>CURRENTLY LEARNING</b></sub><br />
+  I&rsquo;m currently learning Docker and exploring containerization and deployment workflows. I&rsquo;m also interested in expanding my knowledge of AI application development, particularly Retrieval-Augmented Generation (RAG), LangChain, and Nginx.
+</p>
+
+<p>
+  <sub><b>BASED IN</b></sub><br />
+  India &nbsp;&middot;&nbsp; Building on GitHub since 2023
+</p>
 
 <br />
 <hr />
@@ -149,54 +149,46 @@
 <a id="currently-building"></a>
 <sub><b>03 &nbsp;&mdash;&nbsp; CURRENTLY BUILDING</b></sub>
 
-<!-- CLOUDFUSION:START — Update status, focus bullets, stack, or live URL here as the project evolves -->
-<table width="100%" border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td width="64%" valign="top">
-      <p>
-        <img src="https://img.shields.io/badge/STATUS-IN%20ACTIVE%20DEVELOPMENT-6E8EB8?style=flat-square&amp;labelColor=161B22" alt="Status: In Active Development" />
-      </p>
-      <h2>CloudFusion</h2>
-      <p>
-        CloudFusion is a unified cloud storage platform designed to bring multiple cloud accounts
-        into one workspace. Instead of switching between different storage providers, users can
-        connect their accounts and manage their files through a centralized interface.
-      </p>
-      <p>
-        The platform focuses on simplifying file management through unified browsing, cross-account
-        search, file uploads, storage management, and in-browser previews. Its provider-based
-        architecture is designed to support integrations with services such as Google Drive, AWS S3,
-        Dropbox, and OneDrive.
-      </p>
-      <p>
-        <a href="https://github.com/Soyab-Aktar/cloudfusion"><b>View Repository &rarr;</b></a>
-      </p>
-    </td>
-    <td width="36%" valign="top">
-      <table>
-        <tr>
-          <td>
-            <sub><b>FRONTEND</b></sub><br />
-            Next.js, TypeScript, Tailwind&nbsp;CSS, shadcn/ui, Base&nbsp;UI, TanStack&nbsp;Form, Axios, Zod
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <sub><b>BACKEND</b></sub><br />
-            Express, TypeScript, Prisma, PostgreSQL, Better&nbsp;Auth, Google&nbsp;Drive&nbsp;API, Busboy, Multer, Helmet
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <sub><b>CORE MODULES</b></sub><br />
-            <code>auth</code> &middot; <code>connectedAccount</code> &middot; <code>file</code><br />
-            <code>folder</code> &middot; <code>storage</code> &middot; <code>upload</code>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+<!-- CLOUDFUSION:START — Update status, description, stack, or live URL here as the project evolves -->
+<p>
+  <img src="https://img.shields.io/badge/STATUS-IN%20ACTIVE%20DEVELOPMENT-6E8EB8?style=flat-square&amp;labelColor=161B22" alt="Status: In Active Development" />
+</p>
+
+<h2>CloudFusion</h2>
+
+<p>
+  CloudFusion is a unified cloud storage platform designed to bring multiple cloud accounts
+  into one workspace. Instead of switching between different storage providers, users can
+  connect their accounts and manage their files through a centralized interface.
+</p>
+
+<p>
+  The platform focuses on simplifying file management through unified browsing, cross-account
+  search, file uploads, storage management, and in-browser previews. Its provider-based
+  architecture is designed to support integrations with services such as Google Drive, AWS S3,
+  Dropbox, and OneDrive.
+</p>
+
+<p>
+  <a href="https://github.com/Soyab-Aktar/cloudfusion"><b>View Repository &rarr;</b></a>
+</p>
+
+<br />
+
+<p>
+  <sub><b>FRONTEND</b></sub><br />
+  Next.js, TypeScript, Tailwind&nbsp;CSS, shadcn/ui, Base&nbsp;UI, TanStack&nbsp;Form, Axios, Zod
+</p>
+
+<p>
+  <sub><b>BACKEND</b></sub><br />
+  Express, TypeScript, Prisma, PostgreSQL, Better&nbsp;Auth, Google&nbsp;Drive&nbsp;API, Busboy, Multer, Helmet
+</p>
+
+<p>
+  <sub><b>CORE MODULES</b></sub><br />
+  <code>auth</code> &middot; <code>connectedAccount</code> &middot; <code>file</code> &middot; <code>folder</code> &middot; <code>storage</code> &middot; <code>upload</code>
+</p>
 <!-- CLOUDFUSION:END -->
 
 <br />
@@ -243,13 +235,13 @@
 <a id="connect"></a>
 <sub><b>05 &nbsp;&mdash;&nbsp; CONNECT</b></sub>
 
-<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<table>
   <tr>
     <td valign="middle">
       <h3>Let&rsquo;s build something thoughtful.</h3>
       <p><sub>Open to collaborations, full-stack projects, and engineering conversations.</sub></p>
     </td>
-    <td width="140" align="right" valign="middle">
+    <td align="right" valign="middle">
       <a href="https://github.com/Soyab-Aktar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ECEEF2" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/1F2328" /><img src="https://cdn.simpleicons.org/github/6E8EB8" width="14" height="14" alt="GitHub" /></picture>&nbsp;<b>GitHub</b>&nbsp;&rarr;</a>
     </td>
   </tr>
