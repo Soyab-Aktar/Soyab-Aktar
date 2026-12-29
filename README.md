@@ -223,17 +223,3 @@
 </p>
 
 <br />
-<hr />
-
-<a id="connect"></a>
-<sub><b>05 &nbsp;&mdash;&nbsp; CONNECT</b></sub>
-
-<h3>Let&rsquo;s build something thoughtful.</h3>
-<p><sub>Open to collaborations, full-stack projects, and engineering conversations.</sub></p>
-<p>
-  <a href="https://github.com/Soyab-Aktar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ECEEF2" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/1F2328" /><img src="https://cdn.simpleicons.org/github/6E8EB8" width="14" height="14" alt="GitHub" /></picture>&nbsp;<b>GitHub</b>&nbsp;&rarr;</a>
-</p>
-
-<p align="center">
-  <sub>EVO &nbsp;&middot;&nbsp; India &nbsp;&middot;&nbsp; @Soyab-Aktar</sub>
-</p>
