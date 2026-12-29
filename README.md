@@ -235,17 +235,11 @@
 <a id="connect"></a>
 <sub><b>05 &nbsp;&mdash;&nbsp; CONNECT</b></sub>
 
-<table width="100%">
-  <tr>
-    <td width="72%" valign="middle">
-      <h3>Let&rsquo;s build something thoughtful.</h3>
-      <p><sub>Open to collaborations, full-stack projects, and engineering conversations.</sub></p>
-    </td>
-    <td width="28%" align="right" valign="middle">
-      <a href="https://github.com/Soyab-Aktar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ECEEF2" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/1F2328" /><img src="https://cdn.simpleicons.org/github/6E8EB8" width="14" height="14" alt="GitHub" /></picture>&nbsp;<b>GitHub</b>&nbsp;&rarr;</a>
-    </td>
-  </tr>
-</table>
+<h3>Let&rsquo;s build something thoughtful.</h3>
+<p><sub>Open to collaborations, full-stack projects, and engineering conversations.</sub></p>
+<p>
+  <a href="https://github.com/Soyab-Aktar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ECEEF2" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/1F2328" /><img src="https://cdn.simpleicons.org/github/6E8EB8" width="14" height="14" alt="GitHub" /></picture>&nbsp;<b>GitHub</b>&nbsp;&rarr;</a>
+</p>
 
 <p align="center">
   <sub>EVO &nbsp;&middot;&nbsp; India &nbsp;&middot;&nbsp; @Soyab-Aktar</sub>
