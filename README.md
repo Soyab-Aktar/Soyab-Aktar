@@ -12,8 +12,6 @@
   />
 </p>
 
-<br />
-
 <p><sub><b>FULL-STACK DEVELOPER &nbsp;&middot;&nbsp; INDIA &nbsp;&middot;&nbsp; @SOYAB-AKTAR</b></sub></p>
 <h1>EVO</h1>
 <p><b>Full-stack systems, restrained interfaces, and software built to hold up.</b></p>
