@@ -21,15 +21,6 @@
   <a href="https://github.com/Soyab-Aktar/cloudfusion"><b>CloudFusion</b></a>,
   a multi-provider cloud storage platform.
 </p>
-<p>
-  <sub>
-    <a href="#about">About</a> &nbsp;&middot;&nbsp;
-    <a href="#stack">Stack</a> &nbsp;&middot;&nbsp;
-    <a href="#currently-building">CloudFusion</a> &nbsp;&middot;&nbsp;
-    <a href="#activity">Activity</a> &nbsp;&middot;&nbsp;
-    <a href="#connect">Connect</a>
-  </sub>
-</p>
 
 <hr />
 
